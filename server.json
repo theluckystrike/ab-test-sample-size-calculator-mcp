@@ -3,8 +3,16 @@
   "name": "io.github.theluckystrike/ab-test-sample-size-calculator-mcp",
   "title": "A/B Test Sample Size Calculator MCP",
   "description": "Exact A/B test sample size, duration, z-test, chi-square, Fisher-Freeman-Halton and peeking risk.",
-  "version": "1.0.0",
-  "websiteUrl": "https://abwex.com/tools/sample-size-calculator.html",
-  "repository": { "url": "https://github.com/theluckystrike/ab-test-sample-size-calculator-mcp", "source": "github" },
-  "remotes": [{ "type": "streamable-http", "url": "https://ab-test-sample-size-calculator-mcp.lipmichal.workers.dev/mcp" }]
+  "version": "1.0.1",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/ab-test-sample-size-calculator-mcp/",
+  "repository": {
+    "url": "https://github.com/theluckystrike/ab-test-sample-size-calculator-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ab-test-sample-size-calculator-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
 }
